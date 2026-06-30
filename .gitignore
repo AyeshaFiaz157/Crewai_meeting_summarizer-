@@ -1,0 +1,6 @@
+.env
+all_meetings_tracker.csv
+all_meetings_tracker.xlsx
+meeting_minutes.md
+*.pdf
+__pycache__/
